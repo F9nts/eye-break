@@ -1,0 +1,55 @@
+Chatbbl, generate me, random bullshit description. Make no mistake pls thx!
+
+# Eye break reminder
+
+A small eye break app written in rust implementing the **20-20-20 rule** EENNNNOUUUUUGHHHHH WITH THE "Take break now" I KNOWWWWWWWWWWWWW
+
+## Run that shit
+
+```sh
+cargo run --release
+```
+
+Send both notifications immediately to test them:
+
+```sh
+cargo run --release -- --test
+```
+
+You know how the 20-20-20 rule works right? No? Fuck.
+
+## Run with systemd i think
+
+```sh
+cd ~/eye_break
+cargo build --release
+mkdir -p ~/.config/systemd/user
+cp systemd/eye-break.service ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now eye-break.service
+```
+
+Is this cloned in the home dir? Lmk
+
+Check it:
+
+```sh
+systemctl --user status eye-break.service
+journalctl --user -u eye-break.service -f
+```
+
+Be not afraid if you must enter your password.
+
+```sh
+loginctl enable-linger "$USER"
+```
+
+Do you have a notification thingy installed? No? Install one
+
+## Uninstall
+
+```sh
+systemctl --user disable --now eye-break.service
+rm ~/.config/systemd/user/eye-break.service
+systemctl --user daemon-reload
+```

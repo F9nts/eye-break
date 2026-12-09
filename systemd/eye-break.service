@@ -1,0 +1,15 @@
+[Unit]
+Description=sicaz.dev's eye break reminder in rust, enjoy!
+After=graphical-session.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=%h/eye_break/target/release/eye_break
+WorkingDirectory=%h/eye_break
+Restart=always
+RestartSec=10s
+SyslogIdentifier=eye-break
+
+[Install]
+WantedBy=default.target
