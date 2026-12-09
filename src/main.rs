@@ -1,5 +1,3 @@
-//! Eye break reminder implementing the 20-20-20 rule.
-
 use std::{
     env,
     path::{Path, PathBuf},
@@ -9,10 +7,8 @@ use std::{
 
 use notify_rust::Notification;
 
-/// Look away every 20 minutes.
 const REMINDER_INTERVAL: Duration = Duration::from_secs(20 * 60);
 
-/// Keep looking at something at least 20 feet away for 20 seconds.
 const BREAK_DURATION: Duration = Duration::from_secs(20);
 
 #[derive(Clone, Copy, Debug)]
@@ -105,8 +101,6 @@ fn check_assets() {
     }
 }
 
-/// Send one fresh notification. `id(0)` sends `replaces_id=0`, asking the
-/// notification server to create a new notification instead of replacing an old one.
 fn send_notification(kind: NotificationKind) -> Option<u32> {
     let image_path = asset_path(kind.image_file());
 
@@ -117,8 +111,12 @@ fn send_notification(kind: NotificationKind) -> Option<u32> {
         .body(kind.body())
         .icon(&image_path)
         .image_path(&image_path)
+<<<<<<< HEAD
         .sound_name("message-new-instant")
         .id(0); // replaces_id=0: create a unique notification; never overwrite another.
+=======
+        .id(0);
+>>>>>>> 9cd0caa124c8c9b4847db4905f720955fe3791ce
 
     match notification.show() {
         Ok(handle) => {
@@ -127,7 +125,6 @@ fn send_notification(kind: NotificationKind) -> Option<u32> {
             Some(id)
         }
         Err(error) => {
-            // Keep the timer alive if the notification service is temporarily unavailable.
             eprintln!("failed to send {kind:?} notification: {error}");
             None
         }
@@ -162,8 +159,6 @@ fn run_forever() -> ! {
 
         next_reminder += REMINDER_INTERVAL;
 
-        // If notification delivery or system sleep made us late, skip missed
-        // reminders rather than sending a burst of overdue notifications.
         let now = Instant::now();
         while next_reminder <= now {
             next_reminder += REMINDER_INTERVAL;

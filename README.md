@@ -1,5 +1,7 @@
 Chatbbl, generate me, random bullshit description. Make no mistake pls thx!
 
+YES THIS HAS NSO REFERENCES IN IT, I LOVE NSO, FUCK YOU IF YOU HATE AME-CHAN! ALL MY HOMIES LOVE AME-CHAN!!!!
+
 # Eye break reminder
 
 A small eye break app written in rust implementing the **20-20-20 rule** EENNNNOUUUUUGHHHHH WITH THE "Take break now" I KNOWWWWWWWWWWWWW
@@ -53,3 +55,5 @@ systemctl --user disable --now eye-break.service
 rm ~/.config/systemd/user/eye-break.service
 systemctl --user daemon-reload
 ```
+
+Windows release soon, maybe, I think about it. I think, lmk
