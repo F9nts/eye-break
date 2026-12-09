@@ -117,6 +117,7 @@ fn send_notification(kind: NotificationKind) -> Option<u32> {
         .body(kind.body())
         .icon(&image_path)
         .image_path(&image_path)
+        .sound_name("message-new-instant")
         .id(0); // replaces_id=0: create a unique notification; never overwrite another.
 
     match notification.show() {
