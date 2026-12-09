@@ -53,3 +53,5 @@ systemctl --user disable --now eye-break.service
 rm ~/.config/systemd/user/eye-break.service
 systemctl --user daemon-reload
 ```
+
+Windows release soon, maybe, I think about it. I think, lmk
