@@ -1,6 +1,6 @@
 Chatbbl, generate me, random bullshit description. Make no mistake pls thx!
 
-YES THIS HAS NSO REFERENCES IN IT, I LOVE NSO, FUCK YOU IF YOU HATE AME-CHAN! ALL MY HOMIES LOVE AME-CHAN!!!!
+YES THIS HAS DGR REFERENCES IN IT, I LOVE DGR, FUCK YOU IF YOU HATE FEMME SOULE! ALL MY HOMIES LOVE FEMME!!!!
 
 # Eye break reminder
 
