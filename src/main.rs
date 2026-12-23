@@ -111,12 +111,7 @@ fn send_notification(kind: NotificationKind) -> Option<u32> {
         .body(kind.body())
         .icon(&image_path)
         .image_path(&image_path)
-<<<<<<< HEAD
-        .sound_name("message-new-instant")
-        .id(0); // replaces_id=0: create a unique notification; never overwrite another.
-=======
         .id(0);
->>>>>>> 9cd0caa124c8c9b4847db4905f720955fe3791ce
 
     match notification.show() {
         Ok(handle) => {
