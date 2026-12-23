@@ -5,8 +5,8 @@ StartLimitIntervalSec=0
 
 [Service]
 Type=simple
-ExecStart=%h/eye_break/target/release/eye_break
-WorkingDirectory=%h/eye_break
+ExecStart=%h/eye-break/target/release/eye_break
+WorkingDirectory=%h/eye-break
 Restart=always
 RestartSec=10s
 SyslogIdentifier=eye-break
