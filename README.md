@@ -1,5 +1,3 @@
-> [!IMPORTANT]
-> Remove this line to confirm you've reviewed this PR before submitting.
 Chatbbl, generate me, random bullshit description. Make no mistake pls thx!
 
 YES THIS HAS DGR REFERENCES IN IT, I LOVE DGR, FUCK YOU IF YOU HATE FEMME SOULE! ALL MY HOMIES LOVE FEMME!!!!
@@ -10,14 +8,13 @@ A small eye break app written in rust implementing the **20-20-20 rule** EENNNNO
 
 ## Quick install (recommended)
 
-From the project directory (cloned or extracted release source):
+Im so tired right now
 
 ```sh
 ./install.sh
 ```
 
-The installer builds the release binary, installs the user systemd service, and starts it.
-If a step fails, it prints the failing step/line/exit code and cancels the rest of the install.
+The installer builds the release binary, installs the systemd service, and starts it typescript lol haha get it??
 
 ## Run that shit (manual)
 
