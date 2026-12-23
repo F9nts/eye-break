@@ -6,7 +6,18 @@ YES THIS HAS DGR REFERENCES IN IT, I LOVE DGR, FUCK YOU IF YOU HATE FEMME SOULE!
 
 A small eye break app written in rust implementing the **20-20-20 rule** EENNNNOUUUUUGHHHHH WITH THE "Take break now" I KNOWWWWWWWWWWWWW
 
-## Run that shit
+## Quick install (recommended)
+
+From the project directory (cloned or extracted release source):
+
+```sh
+./install.sh
+```
+
+The installer builds the release binary, installs the user systemd service, and starts it.
+If a step fails, it prints the failing step/line/exit code and cancels the rest of the install.
+
+## Run that shit (manual)
 
 ```sh
 cargo run --release
@@ -20,18 +31,23 @@ cargo run --release -- --test
 
 You know how the 20-20-20 rule works right? No? Fuck.
 
-## Run with systemd i think
+## Run with systemd manually (if you don't want the script)
 
 ```sh
-cd ~/eye_break
 cargo build --release
 mkdir -p ~/.config/systemd/user
 cp systemd/eye-break.service ~/.config/systemd/user/
+# Edit ExecStart/WorkingDirectory in the copied service if your path is different.
 systemctl --user daemon-reload
 systemctl --user enable --now eye-break.service
 ```
 
 Is this cloned in the home dir? Lmk
+
+## Releases
+
+Source code releases are in the `releases/` folder (and can also be published on GitHub Releases) for people who don't want to clone.
+Download/extract the source archive, then run `./install.sh` from the extracted folder.
 
 Check it:
 
